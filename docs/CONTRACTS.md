@@ -7,7 +7,7 @@
 | `SoleFunRound` | [`0x81F2108A8B25943BdF26811714c78C6beF1704da`](https://robinhoodchain.blockscout.com/address/0x81F2108A8B25943BdF26811714c78C6beF1704da) |
 | `SoleFunKeeperV2` | [`0x5956a06B5b2D93416392C04aF52c2c38864730f3`](https://robinhoodchain.blockscout.com/address/0x5956a06B5b2D93416392C04aF52c2c38864730f3) |
 | USDG | [`0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168`](https://robinhoodchain.blockscout.com/address/0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168) |
-| SOLE | [`0x0155c6D2B30cfB6f233e3F92a2F9Da1DB4BcF550`](https://robinhoodchain.blockscout.com/address/0x0155c6D2B30cfB6f233e3F92a2F9Da1DB4BcF550) |
+| SOLE | [`0x3f30c8d1319a33dd0947e4dc825c099d83608c9f`](https://robinhoodchain.blockscout.com/address/0x3f30c8d1319a33dd0947e4dc825c099d83608c9f) |
 
 ## `SoleFunRound`
 
@@ -22,7 +22,7 @@ disabled, even though the SOLE token contract exists.
 
 Official SOLE buy link:
 
-https://www.ponsfamily.com/launchpad/0x0155c6D2B30cfB6f233e3F92a2F9Da1DB4BcF550
+https://www.ponsfamily.com/launchpad/0x3f30c8d1319a33dd0947e4dc825c099d83608c9f
 
 ### Settlement
 
