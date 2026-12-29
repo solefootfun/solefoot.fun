@@ -1,7 +1,10 @@
 "use client";
 
 import { motion, useReducedMotion } from "framer-motion";
-import { ArrowDown, Camera, Footprints, Heart, Trophy } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Camera, Footprints, Heart, Trophy } from "lucide-react";
+
+const SOLANA_MINT = "4eAxhdQP5xN9apzAbLz3whuQoLkyr3Fuc4Z7nBbTpump";
+const BUY_URL = `https://pump.fun/coin/${SOLANA_MINT}`;
 
 export default function Home() {
   const reducedMotion = useReducedMotion();
@@ -23,9 +26,19 @@ export default function Home() {
         <p className="mt-8 max-w-[390px] text-lg leading-7 text-[#a7a89c]">
           Snap a sole. Let the crowd pick a winner.<br />Entries and voting are paused for now.
         </p>
-        <a href="#how-it-works" className="mt-8 inline-flex items-center gap-6 rounded-full bg-[#ff653f] px-7 py-4 text-sm font-bold text-black hover:bg-[#e5ecda]">
-          How it works <ArrowDown size={16} />
-        </a>
+        <div className="mt-7 flex flex-wrap items-center gap-5">
+          <a href={BUY_URL} target="_blank" rel="noopener noreferrer"
+            className="inline-flex items-center gap-3 rounded-full bg-[#ff653f] px-6 py-4 text-sm font-bold text-black hover:bg-[#e5ecda]">
+            Buy on Pump.fun <ArrowUpRight size={18} aria-hidden="true" />
+          </a>
+          <a href="#how-it-works" className="inline-flex items-center gap-2 text-sm text-[#b9baaf] hover:text-white">
+            How it works <ArrowDown size={16} aria-hidden="true" />
+          </a>
+        </div>
+        <div className="mt-5 max-w-[480px] rounded-2xl border border-white/10 bg-[#1b1e17] p-4">
+          <p className="font-mono text-[11px] tracking-[.18em] text-[#ff997c]">SOLANA TOKEN CA</p>
+          <code className="mt-2 block select-all break-all text-sm leading-6 text-[#e5ecda]">{SOLANA_MINT}</code>
+        </div>
       </motion.div>
       <div className="hero-scene relative mx-auto h-[390px] w-full max-w-[580px] sm:h-[510px] lg:h-[590px]" aria-label="Decorative 3D cartoon foot sculpture">
         <div className="scene-orbit scene-orbit-one" /><div className="scene-orbit scene-orbit-two" />
